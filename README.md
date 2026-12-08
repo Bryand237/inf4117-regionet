@@ -154,6 +154,6 @@ Un assistant IA a été utilisé pour s'aider à comprendre le sujet et pour pr�
 - Documentation de FRRouting : [docs.frrouting.org](https://docs.frrouting.org).
 - Documentation de strongSwan : [docs.strongswan.org](https://docs.strongswan.org).
 
-## Auteure
+## Auteur
 
 `DJOUNKAM PANDONG Geraud Bryand`, `Master 1 Recherche, ENSPY`
