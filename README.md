@@ -91,9 +91,9 @@ Les sites A1 et M1 ont **la même plage** : c'est la démonstration de l'isolati
 
 | Labo | Titre | Durée | Preuve attendue | Statut |
 |---|---|---|---|---|
-| 0 | [Préparer la plateforme](labs/lab0.md) | 60 min | Nœuds démarrés, MPLS actif dans le noyau | En cours |
-| 1 | Tunnel IPsec avec IKEv2 | 45 min | 4 messages IKE puis des paquets ESP illisibles | À faire |
-| 2 | GRE, OSPF dans le tunnel, puis IPsec | 45 min | OSPF visible dans GRE, puis seulement ESP | À faire |
+| 0 | [Préparer la plateforme](labs/lab0.md) | 60 min | Nœuds démarrés, MPLS actif dans le noyau | Terminé |
+| 1 | [Tunnel IPsec avec IKEv2](labs/lab1.md) | 45 min | 4 messages IKE puis des paquets ESP illisibles | Terminé |
+| 2 | GRE, OSPF dans le tunnel, puis IPsec | 45 min | OSPF visible dans GRE, puis seulement ESP | En cours |
 | 3 | Cœur MPLS : OSPF et LDP | 45 min | Labels de transport dans la LFIB | À faire |
 | 4 | L3VPN AgroCam et MedCentre | 75 min | Plages identiques isolées ; deux labels sur le fil | À faire |
 | 5 | Extranet vers le serveur commun | 45 min | Accès au serveur sans fuite entre clients | À faire |
