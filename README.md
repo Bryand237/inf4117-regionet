@@ -97,8 +97,8 @@ Les sites A1 et M1 ont **la même plage** : c'est la démonstration de l'isolati
 | 3 | [Cœur MPLS : OSPF et LDP](labs/lab3.md) | 45 min | Labels de transport dans la LFIB | Terminé |
 | 4 | [L3VPN AgroCam et MedCentre](labs/lab4.md) | 75 min | Plages identiques isolées ; deux labels sur le fil | Terminé |
 | 5 | [Extranet vers le serveur commun](labs/lab5.md) | 45 min | Accès au serveur sans fuite entre clients | Terminé |
-| 6 | Passage à SR-MPLS | 60 min | Labels 16001, 16002, 16003... à la place de LDP | En cours |
-| 7 | Panne de lien et TI-LFA | 45 min | Pile de réparation ; pertes mesurées avec et sans TI-LFA | À faire |
+| 6 | [Passage à SR-MPLS](labs/lab6.md) | 60 min | Labels 16001, 16002, 16003... à la place de LDP | Terminé |
+| 7 | Panne de lien et TI-LFA | 45 min | Pile de réparation ; pertes mesurées avec et sans TI-LFA | En cours |
 
 Les laboratoires 3 à 7 forment une chaîne : chacun repart de la configuration du précédent.
 
