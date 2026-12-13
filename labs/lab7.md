@@ -215,11 +215,11 @@ Dans un routeur de cœur d'opérateur, le chemin de secours est **installé à l
 
 Ajouter les images dans `docs/img/` et les référencer ici.
 
-- Commande acceptée et chemin de secours : `![ti-lfa](../docs/img/lab7lab7-ti-lfa.png)`
-- Mesure avec TI-LFA : `![avec ti-lfa](../docs/img/lab7lab7-avec-tilfa.png)`
-- Mesure sans TI-LFA : `![sans ti-lfa](../docs/img/lab7lab7-sans-tilfa.png)`
-- Capture sur L2 avant la coupure : `![capture L2](../docs/img/lab7lab7-capture-L2.png)`
-- Capture sur L1 après la coupure : `![capture L1](../docs/img/lab7lab7-capture-L1.png)`
+- Commande acceptée et chemin de secours : `![ti-lfa](../docs/img/lab7/lab7-ti-lfa.png)`
+- Mesure avec TI-LFA : `![avec ti-lfa](../docs/img/lab7/lab7-avec-tilfa.png)`
+- Mesure sans TI-LFA : `![sans ti-lfa](../docs/img/lab7/lab7-sans-tilfa.png)`
+- Capture sur L2 avant la coupure : `![capture L2](../docs/img/lab7/lab7-capture-L2.png)`
+- Capture sur L1 après la coupure : `![capture L1](../docs/img/lab7/lab7-capture-L1.png)`
 
 ## Problèmes rencontrés et solutions
 
